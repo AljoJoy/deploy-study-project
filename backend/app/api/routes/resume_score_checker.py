@@ -55,7 +55,7 @@ async def analyze(
 
     try:
         completion = await client.chat.completions.create(
-            model="nemotron-3-ultra-550b-a55b:free",
+            model="nemotron-3.5-super-vl:free",
             messages=[
                 {"role": "system", "content": "You are a precise parsing engine. You output raw JSON matching the requested schema template only. Do not talk. Do not explain."},
                 {"role": "user", "content": prompt}
